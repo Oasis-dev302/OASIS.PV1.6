@@ -1,4 +1,4 @@
-# Oasis – serveur en ligne (prototype 1.7)
+# Oasis – serveur en ligne (prototype 1.10)
 
 Ce dossier contient le jeu **et** son serveur. Une fois en ligne, n'importe qui peut jouer avec le lien,
 sans compte claude.ai et sans invitation.
